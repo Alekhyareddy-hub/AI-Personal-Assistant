@@ -14,7 +14,7 @@ class GeminiAssistant:
             )
 
         self.client = genai.Client(api_key=api_key)
-        self.model = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+        self.model = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 
     def answer(self, question, history=None, context=""):
         history = history or []
